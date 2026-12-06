@@ -1,0 +1,27 @@
+{
+  "data_dir": "data",
+  "tokenizer_dir": "data/tokenizer",
+  "image_init": "data/artifacts/calorie_balanced.pt",
+  "text_init": "data/artifacts/calorie_finetuned.pt",
+  "validation_checkpoint": "data/artifacts/calorie_bert_mass.pt",
+  "checkpoint": "data/artifacts/calorie_bert_mass_full.pt",
+  "validation_phase": {
+    "epochs": 12,
+    "text_lr": 8e-06,
+    "image_lr": 4e-05,
+    "head_lr": 0.0005,
+    "ingredient_shuffle": 0.0
+  },
+  "full_train_phase": {
+    "epochs": 6,
+    "text_lr": 5e-06,
+    "image_lr": 2e-05,
+    "head_lr": 0.0002,
+    "ingredient_shuffle": 0.4
+  },
+  "seed": 6767,
+  "validation_fraction": 0.1,
+  "batch_size": 4,
+  "device": "auto",
+  "num_workers": 2
+}
